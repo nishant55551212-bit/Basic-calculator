@@ -73,3 +73,65 @@ int main()
             case 10:
                 printf("Thank you for using calculator!");
                 break;
+                            default:
+                printf("Invalid choice!");
+        }
+
+    } while(choice != 10);
+
+    return 0;
+}
+
+// Addition function
+void addition()
+{
+    float a, b;
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+    printf("Result = %.2f\n", a + b);
+}
+
+// Subtraction function
+void subtraction()
+{
+    float a, b;
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+    printf("Result = %.2f\n", a - b);
+}
+
+// Multiplication function
+void multiplication()
+{
+    float a, b;
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+    printf("Result = %.2f\n", a * b);
+}
+
+// Division function
+void division()
+{
+    float a, b;
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+
+    if(b != 0)
+        printf("Result = %.2f\n", a / b);
+    else
+        printf("Cannot divide by zero!\n");
+}
+
+// Modulus function
+void modulus()
+{
+    int a, b;
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    if(b != 0)
+        printf("Remainder = %d\n", a % b);
+    else
+        printf("Cannot divide by zero!\n");
+}
+
