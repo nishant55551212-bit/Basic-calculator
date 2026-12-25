@@ -141,6 +141,7 @@ void modulus()
 // Square function
 void square()
 {
+    
     float n;
     printf("Enter a number: ");
     scanf("%f", &n);
