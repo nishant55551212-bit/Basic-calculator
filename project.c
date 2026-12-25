@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 #include <math.h>
 
@@ -14,7 +15,7 @@ void factorial();
 
 int main()
 {
-     int choice;
+    int choice;
 
     do
     {
@@ -29,7 +30,8 @@ int main()
         printf("8. Power\n");
         printf("9. Factorial\n");
         printf("10. Exit\n");
-          printf("\nEnter your choice: ");
+
+        printf("\nEnter your choice: ");
         scanf("%d", &choice);
 
         switch(choice)
@@ -73,7 +75,8 @@ int main()
             case 10:
                 printf("Thank you for using calculator!");
                 break;
-                            default:
+
+            default:
                 printf("Invalid choice!");
         }
 
@@ -134,6 +137,7 @@ void modulus()
     else
         printf("Cannot divide by zero!\n");
 }
+
 // Square function
 void square()
 {
