@@ -29,3 +29,47 @@ int main()
         printf("8. Power\n");
         printf("9. Factorial\n");
         printf("10. Exit\n");
+          printf("\nEnter your choice: ");
+        scanf("%d", &choice);
+
+        switch(choice)
+        {
+            case 1:
+                addition();
+                break;
+
+            case 2:
+                subtraction();
+                break;
+
+            case 3:
+                multiplication();
+                break;
+
+            case 4:
+                division();
+                break;
+
+            case 5:
+                modulus();
+                break;
+
+            case 6:
+                square();
+                break;
+
+            case 7:
+                squareRoot();
+                break;
+
+            case 8:
+                power();
+                break;
+
+            case 9:
+                factorial();
+                break;
+
+            case 10:
+                printf("Thank you for using calculator!");
+                break;
