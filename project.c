@@ -134,4 +134,57 @@ void modulus()
     else
         printf("Cannot divide by zero!\n");
 }
+// Square function
+void square()
+{
+    float n;
+    printf("Enter a number: ");
+    scanf("%f", &n);
+    printf("Square = %.2f\n", n * n);
+}
+
+// Square root function
+void squareRoot()
+{
+    float n;
+    printf("Enter a number: ");
+    scanf("%f", &n);
+
+    if(n >= 0)
+        printf("Square Root = %.2f\n", sqrt(n));
+    else
+        printf("Negative number has no real square root!\n");
+}
+
+// Power function
+void power()
+{
+    float a, b;
+    printf("Enter base and exponent: ");
+    scanf("%f %f", &a, &b);
+    printf("Result = %.2f\n", pow(a, b));
+}
+
+// Factorial function
+void factorial()
+{
+    int n, i;
+    unsigned long long fact = 1;
+
+    printf("Enter a non-negative integer (0-20): ");
+    scanf("%d", &n);
+
+    if(n < 0 || n > 20)
+    {
+        printf("Enter a number between 0 and 20!\n");
+        return;
+    }
+
+    for(i = 1; i <= n; i++)
+    {
+        fact = fact * i;
+    }
+
+    printf("Factorial = %llu\n", fact);
+}
 
