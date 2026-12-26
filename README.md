@@ -6,7 +6,7 @@ This is one of my beginner-level programming projects, developed to strengthen m
 
 ## 📌 About the Project
 
-The Smart Calculator is a menu-driven application that allows users to perform basic arithmetic and advanced mathematical calculations.
+The Basic Calculator is a menu-driven application that allows users to perform basic arithmetic and advanced mathematical calculations.
 
 It uses user-defined functions, switch-case statements, loops, and mathematical library functions to perform different operations.
 
