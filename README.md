@@ -1,4 +1,4 @@
-# 🧮 Smart Calculator Using C
+# 🧮 Basic Calculator Using C
 
 A menu-driven calculator built using the **C Programming Language** that performs 9 mathematical operations through a simple and interactive console interface.
 
@@ -144,7 +144,7 @@ I plan to improve this project by adding:
 
 CSE (AI/ML) Student
 
-Project: Smart Calculator Using C
+Project: Basic Calculator Using C
 
 Year: 2026
 
